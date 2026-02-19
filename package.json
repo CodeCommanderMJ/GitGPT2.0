@@ -4,8 +4,7 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "prod": "vite",
-    "build": "vite build",
+    "build": "vite",
     "preview": "vite preview"
   },
   "dependencies": {
